@@ -13,11 +13,11 @@ Welcome to the 2D-Printer wiki!
 | [CTB0500/2](https://github.com/Jason2062/2D-Printer/blob/master/Component%20Datasheets/CTB05002%20Datasheet.pdf "CTB0500/2 Datasheet") | Low Profile interlocking terminal block |5| [Rapid 21-1540](https://www.rapidonline.com/Catalogue/Search?Query=21%201540 "Purchase link")|
 | [M20-6102045](https://github.com/Jason2062/2D-Printer/blob/master/Component%20Datasheets/M20-6102045%20Datasheet.pdf "M20-6102045 Datasheet") | 2.54mm pitch PC/104 40 connectors | 1 | [Farnell 1569230](https://uk.farnell.com/harwin/m20-6102045/socket-pc-104-stackthru-40way/dp/1569230?ost=1569230&ddkey=https%3Aen-GB%2FElement14_United_Kingdom%2Fsearch "Purchase link") |
 | [SG90](https://github.com/Jason2062/2D-Printer/blob/master/Component%20Datasheets/SG90%20Servo%20Motor%20Datasheet.pdf "SG90 Datasheet") | [Micro servo motor](https://components101.com/servo-motor-basics-pinout-datasheet "Introduction of servo motor") | 1 | [eBay](https://www.ebay.com/itm/9G-SG90-MICRO-SERVO-MOTOR-RC-ROBOT-HELICOPTER-AIRPLANE-CONTROL-CAR-BOAT/223460105539?epid=2219686315&hash=item3407429d43:g:cWkAAOSwY7lcmID8&frcectupt=true "Purchase link") |
-|M8 hexagon nut| |4| |
+
 |UEETEK|Flexible shaft couplings 5mm to 8mm stepper motor coupler aluminium alloy joint connector| 4| [Amazon](https://www.amazon.co.uk/UEETEK-Flexible-Couplings-Aluminum-Connector/dp/B074P45W4L/ref=sr_1_3?crid=1P9MDVVWR043V&keywords=3d+printer+coupler&qid=1555150751&s=gateway&sprefix=3d+printer+coupl%2Caps%2C152&sr=8-3 "Purchase link")|
 |Screw rod| 200mm 3D printer T8-2 8mm lead threaded screw rod linear rail bar shaft| 2 |[Amazon](https://www.amazon.co.uk/Screw-200mm-Printer-Threaded-Linear/dp/B06W51X3QC/ref=sr_1_5?crid=3FK26DV30PCH1&keywords=3d+printer+screw+rod&qid=1555150849&s=gateway&sprefix=3d+printer+screw+r%2Caps%2C145&sr=8-5 "Purchase link")|
 |Brass nut| Dia 22mm Brass 8mm 4-Start Flange Nut for CNC 3D Printer Rod Lead Screw|4|[Amazon](https://www.amazon.co.uk/Brass-4-Start-Flange-Printer-Screw/dp/B06X3R7YLX/ref=sr_1_fkmrnull_2?keywords=6+pcs+dia+22mm+brass&qid=1555152468&s=gateway&sr=8-2-fkmrnull "purchase link")| 
-
+|M8 hexagon nut| |4| |
 
 ## Wiring diagram
 ![wiring diagram](https://github.com/Jason2062/2D-Printer/blob/master/Images/wiring%20diagram.svg)
