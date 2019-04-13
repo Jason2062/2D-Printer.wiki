@@ -2,7 +2,7 @@ Welcome to the 2D-Printer wiki!
 
 # Introduction
 ~~picture of printer~~
-![2d printer](https://github.com/Jason2062/2D-Printer/blob/master/Images/2D%20printer.jpg "2D printer")
+![2d printer](https://github.com/Jason2062/2D-Printer/blob/master/Images/2D%20printer.jpg)
 # Hardware design
 ## Bill of material
 ### BOM for 2D Printer
