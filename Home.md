@@ -18,9 +18,9 @@ Welcome to the 2D-Printer wiki!
 |:---------:|:-----------:|:--------:|:--------:|
 | [L293DNE](https://github.com/Jason2062/2D-Printer/blob/master/Component%20Datasheets/L293%20Datasheet.pdf "L293 Datasheet") | Quadruple high current half-H driver | 2 | [onecall 1470423](https://onecall.farnell.com/texas-instruments/l293dne/ic-driver-peripheral-dual-36v/dp/1470423 "Purchase link")|
 | [CTB0500/2](https://github.com/Jason2062/2D-Printer/blob/master/Component%20Datasheets/CTB05002%20Datasheet.pdf "CTB0500/2 Datasheet") | 2 way 14 A low profile interlocking terminal block |5| [Rapid 21-1540](https://www.rapidonline.com/Catalogue/Search?Query=21%201540 "Purchase link")|
-|[CTB0500/3]()|3 way 14A low profile interlocking terminal block |1|[Rapid 21-1545](https://www.rapidonline.com/Catalogue/Search?Query=CamdenBoss%203%20Way%2014A%20Low%20Profile%20Terminal%20Block%205mm%20Pitch "Purchase link")|
+|[CTB0500/3](https://github.com/Jason2062/2D-Printer/blob/master/Component%20Datasheets/CTB05003%20Datasheet.pdf "CTB0500/3 Datasheet")|3 way 14A low profile interlocking terminal block |1|[Rapid 21-1545](https://www.rapidonline.com/Catalogue/Search?Query=CamdenBoss%203%20Way%2014A%20Low%20Profile%20Terminal%20Block%205mm%20Pitch "Purchase link")|
 | [M20-6102045](https://github.com/Jason2062/2D-Printer/blob/master/Component%20Datasheets/M20-6102045%20Datasheet.pdf "M20-6102045 Datasheet") | 2.54mm pitch PC/104 40 connectors | 1 | [Farnell 1569230](https://uk.farnell.com/harwin/m20-6102045/socket-pc-104-stackthru-40way/dp/1569230?ost=1569230&ddkey=https%3Aen-GB%2FElement14_United_Kingdom%2Fsearch "Purchase link") |
-|100uf capacitor||1||
+|10ML100MEFC6.3X5("10ML100MEFC6.3X5 Datasheet")|Electrolytic Capacitor, Miniature, 100 µF, 10 V, ML Series, ± 20%, Radial Leaded, 6.3 mm|1|[Farnell 8126160](https://uk.farnell.com/rubycon/10ml100mefc6-3x5/cap-100-f-10v-20/dp/8126160?st=100uf "Purchase link")|
 
 ## Wiring diagram
 ![wiring diagram](https://github.com/Jason2062/2D-Printer/blob/master/Images/wiring%20diagram.svg)
