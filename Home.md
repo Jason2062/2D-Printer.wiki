@@ -20,11 +20,56 @@ Welcome to the 2D-Printer wiki!
 
 
 <table>
-<th>header
+<th>Servo Motor Control
 </th>
+<th>Motor Driver Board Control</th>
+<th>Stepper Motor Control</th>
 
 <tr>
-<td>1</td>
+<td>
+<table border="1"  cellspacing="0" cellpadding="5px" align="center">
+<tr>
+<td>Raspberry Pi</td>
+<td>Servo Motor</td>
+</tr>
+<tr>
+<td>Pin4(Power)</td>
+<td>5V</td>
+</tr>
+<tr><td>Pin12(GPIO1)</td><td>Signal</td></tr>
+<tr><td>Pin20(Ground)</td><td>Ground</td></tr>
+</table>
+</td>
+<td>
+<table border="1"  cellspacing="0" cellpadding="5px" align="center">
+<tr>
+<td>Raspberry Pi</td>
+<td>L293D Drive Board</td>
+</tr>
+<tr>
+<td>Pin31(GPIO22)/Pin32(GPIO26)</td>
+<td>Pin2(1A)</td>
+</tr>
+<tr><td>Pin33(GPIO23)/Pin36(GPIO27)</td><td>Pin7(2A)</td></tr>
+<tr><td>Pin35(GPIO24)/Pin38(GPIO28)</td><td>Pin10(3A)</td></tr>
+<tr><td>Pin37(GPIO25)/Pin40(GPIO29)</td><td>pin15(4A)</td></tr>
+</table>
+</td>
+<td>
+<table border="1"  cellspacing="0" cellpadding="5px" align="center">
+<tr>
+<td>L293D Drive Board</td>
+<td>Stepper Motor</td>
+</tr>
+<tr>
+<td>pin3(1A)</td>
+<td>Red</td>
+</tr>
+<tr><td>Pin6(2A)</td><td>Green</td></tr>
+<tr><td>Pin11(3A)</td><td>Yellow</td></tr>
+<tr><td>Pin14(4A)</td><td>Gray</td></tr>
+</table>
+</td>
 </tr>
 </table>
 
