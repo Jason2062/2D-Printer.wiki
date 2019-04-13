@@ -27,7 +27,7 @@ Welcome to the 2D-Printer wiki!
 
 <tr>
 <td>
-<table border="1"  cellspacing="0" cellpadding="5px" align="center">
+<table border="1"  cellspacing="0" cellpadding="5px" align="top">
 <tr>
 <td>Raspberry Pi</td>
 <td>Servo Motor</td>
