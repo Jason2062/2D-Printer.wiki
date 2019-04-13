@@ -26,8 +26,8 @@ Welcome to the 2D-Printer wiki!
 <th>Stepper Motor Control</th>
 
 <tr>
-<td>
-<table border="1"  cellspacing="0" cellpadding="5px" align="top">
+<td valign="top">
+<table border="1"  cellspacing="0" cellpadding="5px" align="center">
 <tr>
 <td>Raspberry Pi</td>
 <td>Servo Motor</td>
