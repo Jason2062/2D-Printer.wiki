@@ -20,7 +20,7 @@ Welcome to the 2D-Printer wiki!
 
 
 ## Wiring diagram
-![wiring diagram](https://github.com/Jason2062/2D-Printer/blob/master/Images/Schematic%20Diagram.png)
+![wiring diagram](https://github.com/Jason2062/2D-Printer/blob/master/Images/wiring%20diagram.svg)
 
 
 <table>
