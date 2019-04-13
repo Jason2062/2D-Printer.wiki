@@ -80,12 +80,12 @@ Welcome to the 2D-Printer wiki!
 </tr>
 </table>
 
+<div align=center><img src="https://github.com/Jason2062/2D-Printer/blob/master/Images/Raspberry%20Pi%20GPIO%20Header.png"/></div>
 
-
-## ~~Schematic~~
 
 ## PCB design
-
+~~picture of PCB~~~
+~~the doc link~~~
 
 # Conclusion
 
