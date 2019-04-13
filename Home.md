@@ -93,7 +93,12 @@ Welcome to the 2D-Printer wiki!
 ~~the doc link~~~
 
 # Conclusion
-
+*现况分析
+around 40ms delay, the movement of 鼠标（显示器上图形会和实际绘画的图像有偏差）现在电机运行基于像素比较，实际运行中鼠标运动速度和电机运行速度不匹配，<br> 
+*未来提升
+pcb 无稳压源，电压随运行时间降低，导致电机运行
+需要稳压源增加电源电压
+控制笔换成更稳定的机械结构
 
 # Team member
 # Reference
