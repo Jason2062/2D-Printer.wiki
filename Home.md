@@ -14,6 +14,10 @@ Welcome to the 2D-Printer wiki!
 |Screw rod| 200mm 3D printer T8-2 8mm lead threaded screw rod linear rail bar shaft| 2 |[Amazon](https://www.amazon.co.uk/Screw-200mm-Printer-Threaded-Linear/dp/B06W51X3QC/ref=sr_1_5?crid=3FK26DV30PCH1&keywords=3d+printer+screw+rod&qid=1555150849&s=gateway&sprefix=3d+printer+screw+r%2Caps%2C145&sr=8-5 "Purchase link")|
 |Brass nut| Dia 22mm Brass 8mm 4-Start Flange Nut for CNC 3D Printer Rod Lead Screw|4|[Amazon](https://www.amazon.co.uk/Brass-4-Start-Flange-Printer-Screw/dp/B06X3R7YLX/ref=sr_1_fkmrnull_2?keywords=6+pcs+dia+22mm+brass&qid=1555152468&s=gateway&sr=8-2-fkmrnull "purchase link")| 
 |M8 hexagon nut| Toolcraft Hexagon Nuts DIN 934 Galvanised Steel 8 M8 |4|[Rapid 51-3428](https://www.rapidonline.com/toolcraft-hexagon-nuts-din-934-galvanised-steel-8-m8-pack-of-50-51-3428 "Purchase link") |
+|Stainless steel solid rod|250mm*5mm|2||
+| [Type ①②③④ acrylic board]()|The corresponding size and quantity can be found in datasheet |10||
+
+
 ### BOM for PCB
 | component | Description | Quantity | Supplier |
 |:---------:|:-----------:|:--------:|:--------:|
