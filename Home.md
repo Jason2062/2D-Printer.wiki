@@ -102,7 +102,7 @@ This project is a realtime writing machine, which enable user to write informati
 ![PCB](https://github.com/Jason2062/2D-Printer/blob/master/Images/PCB.jpg)
 ~~the doc link~~~
 
-# Conclusion
+# Evaluation 
 *现况分析
 around 40ms delay, the movement of 鼠标（显示器上图形会和实际绘画的图像有偏差）现在电机运行基于像素比较，实际运行中鼠标运动速度和电机运行速度不匹配，<br> 
 *未来提升
