@@ -2,6 +2,8 @@ Welcome to the 2D-Printer wiki!
 
 # Introduction
 This Realtime 2D printer consists of Acrylic frame, stepper motor 
+<br> 
+Advantage: total cost is cheaper than other pen plotters 
 
 
 ![2d printer](https://github.com/Jason2062/2D-Printer/blob/master/Images/2D%20printer.jpg)
