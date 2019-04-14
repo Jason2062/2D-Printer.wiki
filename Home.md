@@ -98,7 +98,7 @@ Welcome to the 2D-Printer wiki!
 
 
 ## PCB Design
-~~picture of PCB~~~
+![PCB](https://github.com/Jason2062/2D-Printer/blob/master/Images/PCB.jpg)
 ~~the doc link~~~
 
 # Conclusion
