@@ -1,7 +1,7 @@
 Welcome to the 2D-Printer wiki!
 
 # Introduction
-This project is a realtime writing machine, which enable user to write information remotely. This design controls the movement of the pen on the x and y axes through two stepping motors and the up and down movement of the pen through a servo motor.This Wiki page details how to recreate the machine.<br> 
+This project is a realtime writing machine, which enable user to write information remotely. This design controls the movement of the pen on the x and y axes through two stepping motors and the up and down movement of the pen through a servo motor. This Wiki page details how to recreate the machine.<br> 
 
 
 
