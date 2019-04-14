@@ -111,7 +111,7 @@ pcb 无稳压源，电压随运行时间降低，导致电机运行
 控制笔换成更稳定的机械结构
 
 # Team Coordination
-* Wei Zhang - Hardware and software design
+* Wei Zhang - Hardware and software designer
 * Honghao Wang - Researcher and film editor
 * Huanyu Zhang - GitHub maintenance and material purchase
 
