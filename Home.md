@@ -3,8 +3,17 @@ Welcome to the 2D-Printer wiki!
 # Introduction
 ~~picture of printer~~
 ![2d printer](https://github.com/Jason2062/2D-Printer/blob/master/Images/2D%20printer.jpg)
-# Hardware design
-## Bill of material
+
+# Project Planning
+## Gantt Chart
+
+## Team Coordination
+* Wei Zhang
+* Honghao Wang
+* Huanyu Zhang
+
+# Hardware Design
+## Bill of Material
 ### BOM for 2D Printer
 | component | Description | Quantity | Supplier |
 |:---------:|:-----------:|:--------:|:--------:|
@@ -27,7 +36,7 @@ Welcome to the 2D-Printer wiki!
 | [M20-6102045](https://github.com/Jason2062/2D-Printer/blob/master/Component%20Datasheets/M20-6102045%20Datasheet.pdf "M20-6102045 Datasheet") | 2.54mm pitch PC/104 40 connectors | 1 | [Farnell 1569230](https://uk.farnell.com/harwin/m20-6102045/socket-pc-104-stackthru-40way/dp/1569230?ost=1569230&ddkey=https%3Aen-GB%2FElement14_United_Kingdom%2Fsearch "Purchase link") |
 |[10ML100MEFC6.3X5](https://github.com/Jason2062/2D-Printer/blob/master/Component%20Datasheets/10ML100MEFC6.3X5%20%20%20Datasheet.pdf "10ML100MEFC6.3X5 Datasheet")|Electrolytic Capacitor, Miniature, 100 µF, 10 V, ML Series, ± 20%, Radial Leaded, 6.3 mm |1|[Farnell 8126160](https://uk.farnell.com/rubycon/10ml100mefc6-3x5/cap-100-f-10v-20/dp/8126160?st=100uf "Purchase link")|
 
-## Wiring diagram
+## Wiring Diagram
 ![wiring diagram](https://github.com/Jason2062/2D-Printer/blob/master/Images/wiring%20diagram.svg)
 
 
@@ -88,7 +97,7 @@ Welcome to the 2D-Printer wiki!
 <div align=center><img src="https://github.com/Jason2062/2D-Printer/blob/master/Images/Raspberry%20Pi%20GPIO%20Header.png"/></div>
 
 
-## PCB design
+## PCB Design
 ~~picture of PCB~~~
 ~~the doc link~~~
 
@@ -100,7 +109,8 @@ pcb 无稳压源，电压随运行时间降低，导致电机运行
 需要稳压源增加电源电压
 控制笔换成更稳定的机械结构
 
-# Team member
+
+# Social Media
 # Reference
 
 
