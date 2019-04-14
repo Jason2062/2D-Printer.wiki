@@ -5,13 +5,9 @@ This Realtime 2D printer
 ![2d printer](https://github.com/Jason2062/2D-Printer/blob/master/Images/2D%20printer.jpg)
 
 
-# Project Planning
-## Gantt Chart
 
-## Team Coordination
-* Wei Zhang
-* Honghao Wang
-* Huanyu Zhang
+
+
 
 # Hardware Design
 ## Bill of Material
@@ -110,6 +106,10 @@ pcb 无稳压源，电压随运行时间降低，导致电机运行
 需要稳压源增加电源电压
 控制笔换成更稳定的机械结构
 
+# Team Coordination
+* Wei Zhang
+* Honghao Wang
+* Huanyu Zhang
 
 # Social Media
 # Reference
