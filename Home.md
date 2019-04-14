@@ -121,7 +121,9 @@ This 83mm*75mm double sided PCB is manufactured at University of Glasgow. There 
 # Team Coordination
 * Wei Zhang - Hardware and software designer
 * Honghao Wang - Researcher and film editor
-* Huanyu Zhang - GitHub maintainer and material purchaser
+* Huanyu Zhang - GitHub maintainer and material purchaser<br> 
+
+<div align=center><img src="https://github.com/Jason2062/2D-Printer/blob/master/Images/Gantt%20Chart.png"/></div> 
 
 # Social Media
 * [YouTube Channel](https://www.youtube.com/channel/UCkckUoxaxPqnD9tqDzGaDfA?view_as=subscriber)
