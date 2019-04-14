@@ -117,7 +117,6 @@ pcb 无稳压源，电压随运行时间降低，导致电机运行
 
 # Social Media
 * [YouTube](https://www.youtube.com/channel/UCkckUoxaxPqnD9tqDzGaDfA?view_as=subscriber)
-# Reference
 
 
 
