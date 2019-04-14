@@ -100,9 +100,8 @@ This project is a realtime writing machine, which enable user to write informati
 
 ## PCB Design
 ![PCB](https://github.com/Jason2062/2D-Printer/blob/master/Images/PCB.jpg)
-This 83mm*75mm double sided PCB is manufactured at University of Glasgow. All the required files <br> 
-线路联结并不复杂。This project makes use of twp printed circuit boards manufactured at Glasgow University. 
-本次设计中所生产的pcb是double sided，在制造过程中有一定难度。如果想复刻，可以对原理图进行改动，以减少焊接时的难度，相关原理图可以在一下联结中找到。
+This 83mm*75mm double sided PCB is manufactured at University of Glasgow. There has some difficulties in the soldering process. All the files required to recreate this PCB can be found in [PCB design folder](https://github.com/Jason2062/2D-Printer/tree/master/PCB%20design) of this repository. <br> 
+
 
 # Evaluation 
 *现况分析
