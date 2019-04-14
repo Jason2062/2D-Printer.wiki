@@ -4,9 +4,6 @@ Welcome to the 2D-Printer wiki!
 This project is a realtime writing machine, which enable user to write information remotely. This design controls the movement of the pen on the x and y axes through two stepping motors and the up and down movement of the pen through a servo motor.This Wiki page details how to recreate the machine.<br> 
 
 
-This Realtime 2D printer consists of Acrylic frame, stepper motor 
-<br> 
-Advantage: total cost is cheaper than other pen plotters 
 
 
 ![2d printer](https://github.com/Jason2062/2D-Printer/blob/master/Images/2D%20printer.jpg)
@@ -119,7 +116,7 @@ pcb 无稳压源，电压随运行时间降低，导致电机运行
 * Huanyu Zhang - GitHub maintenance and material purchase
 
 # Social Media
-* [YouTube](https://www.youtube.com/channel/UCkckUoxaxPqnD9tqDzGaDfA?view_as=subscriber)
+* [YouTube Channel](https://www.youtube.com/channel/UCkckUoxaxPqnD9tqDzGaDfA?view_as=subscriber)
 
 
 
