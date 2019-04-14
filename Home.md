@@ -106,8 +106,8 @@ This 83mm*75mm double sided PCB is manufactured at University of Glasgow. There 
 
 # Evaluation 
 ## Software Evaluation
-In this design, different motor driving threads are triggered by the comparison result of current coordinates and previous coordinates.  This method minimizes system latency. But each thread requires 40ms runtime. During this time, the comparison of the coordinates is still in progress, but the motor is not driven. This means that the effective coordinates sampling interval is 40ms. During this interval, the mouse moves too fast or too slow will cause the pattern on the screen to be different from the pattern on the paper.<br> 
-In the future improvement, there are two kinds of schemes to consider:<br> 
+- In this design, different motor driving threads are triggered by the comparison result of current coordinates and previous coordinates.  This method minimizes system latency. But each thread requires 40ms runtime. During this time, the comparison of the coordinates is still in progress, but the motor is not driven. This means that the effective coordinates sampling interval is 40ms. During this interval, the mouse moves too fast or too slow will cause the pattern on the screen to be different from the pattern on the paper.<br> 
++ In the future improvement, there are two kinds of schemes to consider: 
 1. limit the moving speed of the mouse or increase the driving voltage so that the mouse moving speed can match the stepper motor speed.<br> 
 2. Rewrite the code architecture. By storing the coordinates value to simulate the mouse move path. Then control the motor. This approach has a huge impact on real time and brings higher latency.
 
@@ -138,7 +138,7 @@ pcb 无稳压源，电压随运行时间降低，导致电机运行
 # Team Coordination
 * Wei Zhang - Hardware and software designer
 * Honghao Wang - Researcher and film editor
-* Huanyu Zhang - GitHub maintainer and material purchase
+* Huanyu Zhang - GitHub maintainer and material purchaser
 
 # Social Media
 * [YouTube Channel](https://www.youtube.com/channel/UCkckUoxaxPqnD9tqDzGaDfA?view_as=subscriber)
