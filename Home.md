@@ -108,32 +108,15 @@ This 83mm*75mm double sided PCB is manufactured at University of Glasgow. There 
 ## Software Evaluation
 - In this design, different motor driving threads are triggered by the comparison result of current coordinates and previous coordinates.  This method minimizes system latency. But each thread requires 40ms runtime. During this time, the comparison of the coordinates is still in progress, but the motor is not driven. This means that the effective coordinates sampling interval is 40ms. During this interval, the mouse moves too fast or too slow will cause the pattern on the screen to be different from the pattern on the paper.<br> 
 + In the future improvement, there are two kinds of schemes to consider: 
-1. limit the moving speed of the mouse or increase the driving voltage so that the mouse moving speed can match the stepper motor speed.<br> 
-2. Rewrite the code architecture. By storing the coordinates value to simulate the mouse move path. Then control the motor. This approach has a huge impact on real time and brings higher latency.
+  1. limit the moving speed of the mouse or increase the driving voltage so that the mouse moving speed can match the stepper motor speed.<br> 
+  2. Rewrite the code architecture. By storing the coordinates value to simulate the mouse move path. Then control the motor. This approach has a huge impact on real time and brings higher latency.
 
 
 
 ## Hardware Evaluation
-This design uses 9V battery power supply, during actual operation, the battery voltage reduces very fast. The voltage drop has a great effect on the operation of the printer. In the subsequent designs, the addition of a voltage regulator module will be considered and the circuit should be improved to help the program dive the motor.<br> 
-现有控制笔的结构并不没有将书写质量提到最高。十分依赖桌面平整程度。未来需要在悬挂装置上进行改良<br> 
-未来可以用轴承来稳定screw shaft，来减少shaft 的摆动，使电机的运作更稳定。
-
-
-
-机械结构
-Current 
-
-
-
-
-
-
-*现况分析
-around 40ms delay, the movement of 鼠标（显示器上图形会和实际绘画的图像有偏差）现在电机运行基于像素比较，实际运行中鼠标运动速度和电机运行速度不匹配，<br> 
-*未来提升
-pcb 无稳压源，电压随运行时间降低，导致电机运行
-需要稳压源增加电源电压
-控制笔换成更稳定的机械结构
+- This design uses 9V battery power supply, during actual operation, the battery voltage reduces very fast. The voltage drop has a great effect on the operation of the printer. In the subsequent designs, the addition of a voltage regulator module will be considered and the circuit should be improved to help the program dive the motor. 
++ The current structure of the pen holder cannot guarantee the writing quality. The writing quality is highly dependent on the level of desktop flatness. Future improvements in the holder structure is needed. 
+- In the future, bearings can be used to stabilize the screw rods to reduce the swing of the rods and make the operation of the motors more stable
 
 # Team Coordination
 * Wei Zhang - Hardware and software designer
