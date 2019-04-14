@@ -115,7 +115,7 @@ pcb 无稳压源，电压随运行时间降低，导致电机运行
 # Team Coordination
 * Wei Zhang - Hardware and software designer
 * Honghao Wang - Researcher and film editor
-* Huanyu Zhang - GitHub maintenance and material purchase
+* Huanyu Zhang - GitHub maintainer and material purchase
 
 # Social Media
 * [YouTube Channel](https://www.youtube.com/channel/UCkckUoxaxPqnD9tqDzGaDfA?view_as=subscriber)
