@@ -1,8 +1,9 @@
 Welcome to the 2D-Printer wiki!
 
 # Introduction
-~~picture of printer~~
+This Realtime 2D printer 
 ![2d printer](https://github.com/Jason2062/2D-Printer/blob/master/Images/2D%20printer.jpg)
+
 
 # Project Planning
 ## Gantt Chart
